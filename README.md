@@ -10,7 +10,7 @@ Algorithm:
 
 2.Add the <head> section with the page title and CSS link.
 
-3.Create a registration form using the <form> tag.
+3.Create a registration form using the <form>tag.
 
 4.Add input fields for first name, last name, email, and password.
 
