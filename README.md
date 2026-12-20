@@ -27,3 +27,23 @@ Algorithm:
 10.Save the HTML and CSS files and open the HTML file in a browser to display the registration form.
 
 
+**PROJECT - 2 : Confidential Email Page (HTML & CSS)**
+
+Algorithm:
+
+1. Create the basic HTML structure using the `<!DOCTYPE html>` declaration.
+
+2. Add the `<head>` section with the page title and CSS link.
+
+3. Create the confidential email page layout using HTML elements.
+
+4. Add the required content to display the confidential email information.
+
+5. Use CSS to style the page layout, text, background, and other elements.
+
+6. Save the HTML and CSS files.
+
+7. Open `index.html` in a browser to view the output.
+
+
+
